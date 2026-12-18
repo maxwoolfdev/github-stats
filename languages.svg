@@ -134,13 +134,13 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f1e05a; 
-  width: 63.051%;
+  width: 63.046%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 16.979%;
+  width: 16.978%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 6.861%;
+  width: 6.860%;
 " class="progress-item"></span><span style="
   background-color: #000080; 
   width: 4.509%;
@@ -167,7 +167,7 @@ div.ellipsis {
   width: 0.305%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.293%;
+  width: 0.292%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
   width: 0.164%;
@@ -198,6 +198,9 @@ div.ellipsis {
 " class="progress-item"></span><span style="
   background-color: #007800; 
   width: 0.011%;
+" class="progress-item"></span><span style="
+  background-color: #00ADD8; 
+  width: 0.009%;
 " class="progress-item"></span><span style="
   background-color: #0298c3; 
   width: 0.008%;
@@ -581,6 +584,22 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
+      style="fill: #00ADD8;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Go</span>
+  <span class="percent">0.01%</span>
+</li>
+<li style="animation-delay: 3600ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
       style="fill: #0298c3;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -593,7 +612,7 @@ div.ellipsis {
   <span class="lang">Perl</span>
   <span class="percent">0.01%</span>
 </li>
-<li style="animation-delay: 3600ms;">
+<li style="animation-delay: 3750ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -609,7 +628,7 @@ div.ellipsis {
   <span class="lang">Dune</span>
   <span class="percent">0.01%</span>
 </li>
-<li style="animation-delay: 3750ms;">
+<li style="animation-delay: 3900ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -625,7 +644,7 @@ div.ellipsis {
   <span class="lang">PowerShell</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 3900ms;">
+<li style="animation-delay: 4050ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -641,7 +660,7 @@ div.ellipsis {
   <span class="lang">OCaml</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 4050ms;">
+<li style="animation-delay: 4200ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -657,7 +676,7 @@ div.ellipsis {
   <span class="lang">Batchfile</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 4200ms;">
+<li style="animation-delay: 4350ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -673,7 +692,7 @@ div.ellipsis {
   <span class="lang">Mermaid</span>
   <span class="percent">0.00%</span>
 </li>
-<li style="animation-delay: 4350ms;">
+<li style="animation-delay: 4500ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
